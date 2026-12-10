@@ -1,17 +1,17 @@
 # Guideline v1 · Nhom044 · Day 24
 
 - **Guideline owner:** HUY
-- Cập nhật từ `guideline_v0.md` theo các đề xuất trong `cr_form.csv`. **Chỉ áp dụng đề xuất có `trang_thai = da_duyet`.** Đề xuất còn `cho_duyet` thì vòng 2 tiếp tục theo quy tắc v0 tương ứng.
+- Cập nhật từ `guideline_v0.md` theo các đề xuất trong `cr_form.csv`. **Chỉ áp dụng đề xuất có `trang_thai = da_duyet`.** ĐX-01 đến ĐX-04 đã được nhóm duyệt (`da_duyet`).
 - **Phạm vi:** 5 lớp cố định (`Car`, `Truck`, `Bus`, `Cyclist`, `Pedestrian`), chi tiết ở `R-N044-07`. Mỗi cuboid là `Shape` (không dùng Track).
 
 ## Changelog (v0 → v1)
 
 | Mã đề xuất (`de_xuat_id`) | Rule ID ảnh hưởng | Nội dung thay đổi | Bằng chứng (L4 vòng 1) | Người duyệt |
 | --- | --- | --- | --- | --- |
-| ĐX-01 | `R-N044-02` | Hộp trong 30 m có ≥ 20 điểm LiDAR: không xóa khi chưa đối chiếu camera; hộp lệch thì sửa, không xóa | K1 ghi 22 lỗi E5 do T xóa hộp ≥ 20 điểm; K2 lật lại 15/22 → 15 ca tranh chấp | chờ duyệt |
-| ĐX-02 | `R-N044-07` (mới) | Phạm vi thành quy tắc có Rule ID; tâm > 50 m không vẽ; chỉnh kích thước mặc định của tool auto-cuboid | 12 hộp ngoài 50 m còn trong `r1_L4_K2` (8 do T, 4 do K1) | chờ duyệt |
-| ĐX-03 | `R-N044-05` | Pedestrian và Cyclist chồng nhau trên cùng một người → giữ đúng một hộp theo camera, không xóa cả hai | s01f35: K2 xóa cả hai hộp, hộp Cyclist có 484 điểm | chờ duyệt |
-| ĐX-04 | `R-N044-08` (mới) | Hộp phải thẳng đứng: chỉ xoay ở view Top, `rx = ry = 0` trước khi xuất | 41 hộp nghiêng 0,2°–2,4° làm `export_snapshot.py` dừng | chờ duyệt |
+| ĐX-01 | `R-N044-02` | Hộp trong 30 m có ≥ 20 điểm LiDAR: không xóa khi chưa đối chiếu camera; hộp lệch thì sửa, không xóa | K1 ghi 22 lỗi E5 do T xóa hộp ≥ 20 điểm; K2 lật lại 15/22 → 15 ca tranh chấp | Nhom044 |
+| ĐX-02 | `R-N044-07` (mới) | Phạm vi thành quy tắc có Rule ID; tâm > 50 m không vẽ; chỉnh kích thước mặc định của tool auto-cuboid | 12 hộp ngoài 50 m còn trong `r1_L4_K2` (8 do T, 4 do K1) | Nhom044 |
+| ĐX-03 | `R-N044-05` | Pedestrian và Cyclist chồng nhau trên cùng một người → giữ đúng một hộp theo camera, không xóa cả hai | s01f35: K2 xóa cả hai hộp, hộp Cyclist có 484 điểm | Nhom044 |
+| ĐX-04 | `R-N044-08` (mới) | Hộp phải thẳng đứng: chỉ xoay ở view Top, `rx = ry = 0` trước khi xuất | 41 hộp nghiêng 0,2°–2,4° làm `export_snapshot.py` dừng | Nhom044 |
 | Đơn A/B của Coach | — | Chưa áp dụng; cập nhật khi Coach công bố đơn | — | Coach |
 
 ## Bộ quy tắc áp dụng ở vòng 2
