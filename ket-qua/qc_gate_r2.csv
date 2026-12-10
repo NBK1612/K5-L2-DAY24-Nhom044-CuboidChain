@@ -1,0 +1,13 @@
+round,lat,snapshot,frame,box_id,class,luat,ma_loi,xu_ly,ly_do
+2,L4,r2_L4_T.csv,s01f35,5504,Cyclist,R_SIZE,E3,giu,"Tac gia HUY xem lai va giu nguyen; lwh 1.33x0.70x1.48 m, cach 17.0 m, Bang 4.3 Cyclist: dai 1,6-3,5 / rong 0,50-1,50 / cao 1,40-2,00; chuyen K1 doi chieu camera"
+2,L4,r2_L4_T.csv,s01f35,5512,Cyclist,R_SIZE,E3,giu,"Tac gia HUY xem lai va giu nguyen; lwh 1.27x0.60x1.59 m, cach 14.2 m, Bang 4.3 Cyclist: dai 1,6-3,5 / rong 0,50-1,50 / cao 1,40-2,00; chuyen K1 doi chieu camera"
+2,L4,r2_L4_T.csv,s03f15,5584,Cyclist,R_SIZE,E3,giu,"Tac gia HUY xem lai va giu nguyen; lwh 1.65x0.42x1.74 m, cach 37.0 m, Bang 4.3 Cyclist: dai 1,6-3,5 / rong 0,50-1,50 / cao 1,40-2,00; chuyen K1 doi chieu camera"
+2,L4,r2_L4_T.csv,s04f56,5618,Car,R_SIZE,E3,giu,"Tac gia HUY xem lai va giu nguyen; lwh 4.58x2.44x1.75 m, cach 6.2 m, Bang 4.3 Car: dai 3,8-5,3 / rong 1,70-2,10 / cao 1,40-2,10; chuyen K1 doi chieu camera"
+2,L4,r2_L4_T.csv,s05f43,5679,Truck,R_SIZE,E3,giu,"Tac gia HUY xem lai va giu nguyen; lwh 10.54x3.61x3.51 m, cach 41.5 m, Bang 4.3 Truck: dai 2,0-16,0 / rong 1,50-2,60 / cao 0,80-4,10; chuyen K1 doi chieu camera"
+2,L4,r2_L4_T.csv,s01f35,(da xoa) r0#5534,Pedestrian,-,E5?,chuyen K1,"Tac gia xoa hop Pedestrian cach 9,6 m (x=-6,9 y=-6,7) co 333 diem; chua co ghi chu camera; K1 kiem: neu co nguoi thi ve lai (E5 nang)"
+2,L4,r2_L4_K1.csv,s01f35,5504,Cyclist,R_SIZE,E3,chuyen K2,"K1 DUNG da xem, chua sua; lwh 1.33x0.70x1.48 m"
+2,L4,r2_L4_K1.csv,s01f35,5512,Cyclist,R_SIZE,E3,chuyen K2,"K1 DUNG da xem, chua sua; lwh 1.27x0.60x1.59 m"
+2,L4,r2_L4_K1.csv,s03f15,5584,Cyclist,R_SIZE,E3,chuyen K2,"K1 DUNG da xem, chua sua; lwh 1.65x0.42x1.74 m"
+2,L4,r2_L4_K1.csv,s04f56,5618,Car,R_SIZE,E3,chuyen K2,"K1 DUNG da xem, chua sua; lwh 4.58x2.44x1.75 m"
+2,L4,r2_L4_K1.csv,s05f43,5679,Truck,R_SIZE,E3,chuyen K2,"K1 DUNG da xem, chua sua; lwh 10.54x3.61x3.51 m"
+2,L4,r2_L4_K1.csv,s01f35,(da xoa) r0#5534,Pedestrian,-,E5?,chuyen K2,"Vi tri truoc-phai 9,6 m (x=-6,9 y=-6,7), 333 diem; K1 chua xac nhan co nguoi; K2 doi chieu camera"
