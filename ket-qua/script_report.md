@@ -92,7 +92,7 @@ Các ca tự tạo dưới đây không được tính vào số đo ở mục 3
 ## 6. Vòng 2 và cổng QC
 
 - Đo vòng 2 (`schedule_r2.csv`): 5 dòng audit đối chiếu được, 1 dòng E5 ngoài mẫu. Script gắn 44 cờ, khớp 0. Recall 0/5 = 0%, precision tối thiểu 0/44 = 0%. Mẫu vòng 2 quá nhỏ (5 dòng) nên không kết luận được luật nào tốt hơn ở vòng này.
-- Cổng QC: nhóm chỉ ghi nhận bằng chứng chạy `checks.py` trước khi chuyền ở **L2** (0 cờ ở cả ba lượt).
+- Cổng QC: nhóm có bằng chứng chạy `checks.py` trước khi chuyền ở **L2** (0 cờ ở cả ba lượt) và **L4** (`qc_gate_r2.csv`). Ở L4, `checks.py` gắn 9 cờ ở mỗi lượt. `qc_gate_r2.csv` ghi 5 cờ R_SIZE, tác giả xem lại và giữ hộp. 4 cờ R_NGUOC_DAU (5503, 5695, 5700 ở s01f35; 5664 ở s03f15) không được ghi trong file cổng; chúng thuộc nhóm cờ R_NGUOC_DAU được xem lại trên v1 ở dòng dưới.
 - Trên bản v1 (`r2_*_K2`): L1 còn 10 cờ, L3 còn 2, L4 còn 9; L2 và L5 còn 0. Cả 21 cờ đều được tác giả và người kiểm xem lại và giữ nguyên, lý do là hộp đúng nên cờ là cờ nhầm. Chia theo luật: R_NGUOC_DAU 10, R_DAY 5, R_SIZE 5, R_MA_NEN 1.
 
 ## 7. Dùng AI và nguồn audit
