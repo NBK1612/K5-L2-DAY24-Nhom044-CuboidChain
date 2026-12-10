@@ -1,0 +1,7 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s04f34,3816,Cyclist,DUNG,KIEN,2,E5,nang,co,PL,"R-N044-02 thieu nguoi di xe may 29 m sau hang rao (cam01, cam06); hop moi 3816",khong
+2,L3,s02f20,8477,Car,KIEN,XANH,2,E1,nang,co,PL,[R-N044-03] hop nguoc dau 180 do (yaw 94.8 -> 274.8 deg) cung lan ego ben phai dai phan cach tren cam03 va BEV,khong
+2,L3,s03f09,8491,Cyclist,KIEN,XANH,2,E8,nhe,co,PL,[R-N044-01/DX-02] Cyclist bi cot den va nguoi phia truoc che ~25% tren cam03; bat occluded=1,khong
+2,L3,s01f28,8462,Car,KIEN,HUY,3,E1,nang,co,PL,[R-N044-03] hop nguoc dau 180 do (yaw 211.0 -> 31.0 deg) tren cam09; dau xe quay sang phai qua vach sang duong,khong
+2,L5,s01f47,4727,Car,XANH,KHANH,2,E2,chinh,co,T,đáy hạ 0.78 m; cách 34 m,khong
+2,L5,s01f47,4932,Pedestrian,XANH,KHANH,2,E3,nhe,co,T,cao chỉnh 8% (dưới ngưỡng 15%); cách 14 m,khong

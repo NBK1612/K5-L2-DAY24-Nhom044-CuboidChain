@@ -1,0 +1,114 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f01,2858,Car,DUNG,KHANH,2,E4,chinh,co,T,"R-N044-05 sai lop: camera thay nguoi di xe may -> Cyclist, thu hop 1,9x0,8x1,7 m"
+1,L1,s01f01,2863,Car,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay bui cay, khong co vat"
+1,L1,s01f01,2865,Car,DUNG,KHANH,2,E4,chinh,co,T,"R-N044-05 sai lop: camera thay nguoi di xe may -> Cyclist, thu hop 1,9x0,8x1,7 m"
+1,L1,s01f01,2868,Car,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay rao chan soc vang den va coc, khong co vat"
+1,L1,s01f01,2871,Car,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay bui cay, khong co vat"
+1,L1,s01f01,3805,Bus,DUNG,KHANH,2,E5,nang,co,PL,"R-N044-02 thieu vat: xe buyt xanh 27 m, cam07/cam08; pre-label bo sot"
+1,L1,s01f01,3809,Cyclist,DUNG,KHANH,2,E5,chinh,co,T,"R-N044-02 thieu vat: xe may 31 m (hop 2869 bi xoa o luot T), cam06"
+1,L1,s01f53,2883,Cyclist,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay cay, khong co vat"
+1,L1,s01f53,2886,Cyclist,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay bui cay do, khong co vat"
+1,L1,s01f53,2888,Car,DUNG,KHANH,2,E1,nang,co,PL,"R-N044-03 nguoc dau: camera thay den hau o phia mui ten, xoay 180 do"
+1,L1,s01f53,2891,Cyclist,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay cay, khong co vat"
+1,L1,s01f53,2893,Car,DUNG,KHANH,2,E4,chinh,co,T,R-N044-05 sai lop: nguoi dap xe dap -> Cyclist; doi l/w cho dung truc
+1,L1,s01f53,2895,Car,DUNG,KHANH,2,E1,nang,co,T,"R-N044-03 nguoc dau: camera thay den hau o phia mui ten, xoay 180 do"
+1,L1,s01f53,2896,Cyclist,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay bui cay, khong co vat"
+1,L1,s01f53,2899,Cyclist,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay cay, khong co vat"
+1,L1,s01f53,2903,Cyclist,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay goc cay, khong co vat"
+1,L1,s01f53,2904,Car,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay goc cay va xe dap dau, khong co vat"
+1,L1,s01f53,2905,Pedestrian,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay goc cay, khong co vat"
+1,L1,s01f53,2906,Car,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay goc cay va xe dap dau, khong co vat"
+1,L1,s01f53,2907,Cyclist,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay goc cay, khong co vat"
+1,L1,s01f53,3806,Pedestrian,DUNG,KHANH,2,E5,nang,co,PL,"R-N044-02 thieu vat: nguoi di bo 14 m canh xe dap dau, cam07"
+1,L1,s02f48,2910,Car,DUNG,KHANH,2,E1,nang,co,T,"R-N044-03 nguoc dau: camera thay den hau o phia mui ten, xoay 180 do"
+1,L1,s02f48,2918,Cyclist,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay cay, khong co vat"
+1,L1,s02f48,2923,Pedestrian,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay cay, khong co vat"
+1,L1,s02f48,2926,Cyclist,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay ria duong, khong co nguoi, khong co vat"
+1,L1,s02f48,2927,Pedestrian,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay cay, khong co vat"
+1,L1,s02f48,2949,Pedestrian,DUNG,KHANH,2,E6,chinh,co,T,"R-N044-02 hop ma: camera chi thay cot va bon hoa, khong co vat"
+1,L1,s03f33,2957,Car,DUNG,KHANH,2,E1,nang,co,PL,"R-N044-03 nguoc dau: camera thay den hau o phia mui ten, xoay 180 do"
+1,L1,s03f33,2959,Car,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay bui cay, khong co vat"
+1,L1,s03f33,2960,Car,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay bui cay, khong co vat"
+1,L1,s03f33,3807,Pedestrian,DUNG,KHANH,2,E5,nang,co,PL,"R-N044-02 thieu vat: nguoi di bo 11 m tren via he, cam08"
+1,L1,s03f33,3808,Pedestrian,DUNG,KHANH,2,E5,nang,co,T,"R-N044-02 thieu vat: nguoi dung 19 m (hop 2967 bi xoa o luot T), cam08"
+1,L1,s04f34,3002,Car,DUNG,KHANH,2,E6,chinh,co,PL,"R-N044-02 hop ma: camera chi thay hang rao, khong co vat"
+1,L1,s05f18,3803,Truck,DUNG,KHANH,2,E1,nang,co,T,"R-N044-03 nguoc dau: cabin xe tai nam o dau gan (huong -y), mui ten chi ve thung; xoay 180 do"
+1,L1,s05f18,3810,Car,DUNG,KHANH,2,E5,chinh,co,T,"R-N044-02 thieu vat: o to trang sau bui cay 44 m (hop 3023 bi xoa o luot T), cam01/cam07"
+1,L1,s01f01,2858,Cyclist,DUNG,KIEN,3,E3,chinh,co,T,"R-N044-06 dai 1,0 m < rong 2,2 m (dao truc) -> doi l/w, xoay 90 do"
+1,L1,s01f01,2866,Car,DUNG,KIEN,3,E5,chinh,co,T,R-N044-02 xe taxi xanh 41 m that (cam03) bi xoa sau K1 -> khoi phuc (hop moi 3813)
+1,L1,s01f01,3805,Bus,DUNG,KIEN,3,E6,chinh,co,K1,R-N044-02 hop K1 them dat tren hang cay; xe buyt that o 29 m la hop 3811
+1,L1,s01f01,3811,Car,DUNG,KIEN,3,E4,chinh,co,T,"R-N044-05 la xe buyt xanh -> Bus; dai 6,5 -> 11 m, doi tam theo mat truoc o cum diem"
+1,L1,s01f01,3812,Car,DUNG,KIEN,3,E4,chinh,co,T,"R-N044-05 la xe tai thung trang -> Truck; rong 4,2 -> 2,4 m, dai 10,8 -> 6,5 m"
+1,L1,s01f53,2893,Cyclist,DUNG,KIEN,3,E5,nang,co,T,R-N044-02 nguoi dap xe dap 10 m bi xoa sau K1 -> khoi phuc (hop moi 3814)
+1,L1,s01f53,2900,Cyclist,DUNG,KIEN,3,E6,chinh,co,PL,"R-N044-02 hop ma tren bui cay (cam05, cam09); DUNG da xoa sau K1, K2 xac nhan"
+1,L1,s01f53,2901,Cyclist,DUNG,KIEN,3,E4,nang,co,PL,"R-N044-05 hai nguoi dung canh xe dap dau, khong ai dap -> Pedestrian (hop moi 3815)"
+1,L1,s05f18,3015,Truck,DUNG,KIEN,3,E2,nhe,co,T,"R-N044-04 day lo lung 0,17 m -> cham duong"
+1,L1,s05f18,3803,Truck,DUNG,KIEN,3,E2,nhe,co,T,"R-N044-04 day lo lung 0,26 m -> cham duong"
+1,L1,s05f18,3804,Car,DUNG,KIEN,3,E3,chinh,co,T,"R-N044-06 rong 2,5 m > 2,4 m -> 2,1 m"
+1,L1,s05f18,3810,Car,DUNG,KIEN,3,E7,chinh,co,K1,"R-N044-06 diem than xe nam o mot dau hop -> doi tam 2,6 m"
+1,L3,s01f28,8464,Truck,KIEN,HUY,2,E2,chinh,co,T,[R-N044-04] day cao hon mat duong 0.31 m o view Side; ha xuong con 0.19 m
+1,L3,s02f20,8472,Car,KIEN,HUY,2,E2,chinh,co,PL,[R-N044-04] day cao hon mat duong 0.35 m o view Side; ha xuong con 0.07 m
+1,L3,s02f20,8472,Car,KIEN,HUY,2,E3,chinh,co,PL,R-N044-06 lwh 4.14x1.76x1.44 -> 4.23x1.76x1.72 m
+1,L3,s02f20,8477,Car,KIEN,HUY,2,E2,chinh,co,PL,[R-N044-04] day cao hon mat duong 0.44 m o view Side; ha xuong con 0.27 m
+1,L3,s03f09,8496,Car,KIEN,HUY,2,E1,nang,co,PL,[R-N044-03] hop nguoc dau 180 do (yaw 93.1 -> 273.0 deg) doi chieu camera
+1,L3,s03f09,8536,Cyclist,KIEN,HUY,2,E4,chinh,co,T,[R-N044-05] gan nham Car cho Cyclist (kich thuoc 2.00x0.79x1.68 m)
+1,L3,s04f48,8520,Car,KIEN,HUY,2,E1,nang,co,PL,[R-N044-03] hop nguoc dau ~180 do (yaw 93.3 -> 277.8 deg) doi chieu camera
+1,L3,s02f20,8470,Car,KIEN,XANH,3,E2,chinh,co,PL,[R-N044-04] day cao hon mat duong 0.34 m o view Side; ha xuong con 0.05 m
+1,L3,s02f20,8474,Car,KIEN,XANH,3,E2,chinh,co,PL,[R-N044-04] day cao hon mat duong 0.33 m o view Side; ha xuong con 0.08 m
+1,L3,s02f20,8474,Car,KIEN,XANH,3,E8,nhe,co,PL,[R-N044-01] xe bi xe phia truoc (#8470) che >50% tren cam09; bat occluded=1
+1,L3,s02f20,8478,Car,KIEN,XANH,3,E2,chinh,co,K1,[R-N044-04] K1 nang day tu +0.28 m len +0.44 m so voi mat duong; ha nguyen khung -0.40 m con +0.04 m
+1,L3,s03f09,8487,Car,KIEN,XANH,3,E2,chinh,co,PL,[R-N044-04] day cao hon mat duong 0.41 m o view Side va cam03; ha xuong con 0.03 m
+1,L3,s03f09,8489,Car,KIEN,XANH,3,E2,chinh,co,T,[R-N044-04] day cao hon mat duong 0.50 m o view Side; ha nguyen khung -0.46 m con +0.04 m
+1,L3,s03f09,8489,Car,KIEN,XANH,3,E8,nhe,co,T,[R-N044-01] xe bi che >90% sau noc xe phia truoc tren cam03; bat occluded=1
+1,L3,s03f09,8492,Truck,KIEN,XANH,3,E4,chinh,co,T,[R-N044-05] gan nham Car cho xe tai thung khung sat (5.56x2.10x2.09 m) tren cam03; doi sang Truck
+1,L3,s03f09,8492,Truck,KIEN,XANH,3,E8,nhe,co,T,[R-N044-01] phan dau va than trai xe tai bi xe van #8487 che ~30% tren cam03; bat occluded=1
+1,L3,s03f09,8493,Car,KIEN,XANH,3,E2,chinh,co,T,[R-N044-04] day cao hon mat duong 0.38 m o view Side; ha xuong con 0.11 m
+1,L3,s03f09,8493,Car,KIEN,XANH,3,E8,nhe,co,T,[R-N044-01] xe bi che >80% sau Mercedes E300L tren cam03; bat occluded=1
+1,L3,s03f09,8496,Car,KIEN,XANH,3,E8,nhe,co,PL,[R-N044-01] xe bi che >90% sau xe do tren cam09; bat occluded=1
+1,L3,s03f09,8536,Cyclist,KIEN,XANH,3,E8,nhe,co,T,[R-N044-01] Cyclist bi cot den va hang rao cay che ~35% tren cam01; bat occluded=1
+1,L3,s04f48,8521,Car,KIEN,XANH,3,E8,nhe,co,PL,[R-N044-01] xe bi xe bac phia truoc che ~60% tren cam03; bat occluded=1
+1,L4,s01f35,5682,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=24.1m, 74 diem LiDAR); da them hop #5682"
+1,L4,s01f35,5684,Cyclist,HUY,XANH,2,E5,chinh,co,T,"R-N044-02 thieu vat trong 50m (dist=36.2m, 56 diem LiDAR); da them hop #5684"
+1,L4,s01f35,5685,Cyclist,HUY,XANH,2,E5,chinh,co,T,"R-N044-02 thieu vat trong 50m (dist=33.4m, 68 diem LiDAR); da them hop #5685"
+1,L4,s01f35,5689,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=13.7m, 484 diem LiDAR); da them hop #5689"
+1,L4,s01f35,5690,Cyclist,HUY,XANH,2,E5,chinh,co,T,"R-N044-02 thieu vat trong 50m (dist=31.5m, 111 diem LiDAR); da them hop #5690"
+1,L4,s01f35,5691,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=26.9m, 25 diem LiDAR); da them hop #5691"
+1,L4,s01f35,5694,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=14.7m, 302 diem LiDAR); da them hop #5694"
+1,L4,s01f35,5695,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=27.8m, 71 diem LiDAR); da them hop #5695"
+1,L4,s01f35,5696,Pedestrian,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=13.0m, 88 diem LiDAR); da them hop #5696"
+1,L4,s01f35,5698,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=21.8m, 92 diem LiDAR); da them hop #5698"
+1,L4,s01f35,5699,Pedestrian,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=9.6m, 333 diem LiDAR); da them hop #5699"
+1,L4,s01f35,5700,Cyclist,HUY,XANH,2,E5,chinh,co,T,"R-N044-02 thieu vat trong 50m (dist=32.8m, 48 diem LiDAR); da them hop #5700"
+1,L4,s01f35,5701,Pedestrian,HUY,XANH,2,E5,chinh,co,T,"R-N044-02 thieu vat trong 50m (dist=31.9m, 70 diem LiDAR); da them hop #5701"
+1,L4,s02f34,5702,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=25.2m, 61 diem LiDAR); da them hop #5702"
+1,L4,s02f34,5704,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=22.6m, 124 diem LiDAR); da them hop #5704"
+1,L4,s02f34,5705,Car,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=18.9m, 228 diem LiDAR); da them hop #5705"
+1,L4,s02f34,5711,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=17.7m, 123 diem LiDAR); da them hop #5711"
+1,L4,s02f34,5712,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=19.7m, 84 diem LiDAR); da them hop #5712"
+1,L4,s02f34,5713,Cyclist,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=23.9m, 70 diem LiDAR); da them hop #5713"
+1,L4,s04f14,5731,Car,HUY,XANH,2,E5,nang,co,T,"R-N044-02 thieu vat trong 50m (dist=22.2m, 93 diem LiDAR); da them hop #5731"
+1,L4,s04f14,5732,Cyclist,HUY,XANH,2,E5,chinh,co,T,"R-N044-02 thieu vat trong 50m (dist=33.8m, 81 diem LiDAR); da them hop #5732"
+1,L4,s04f14,5736,Cyclist,HUY,XANH,2,E5,chinh,co,T,"R-N044-02 thieu vat trong 50m (dist=34.8m, 57 diem LiDAR); da them hop #5736"
+1,L4,s01f35,5682,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 74 điểm LiDAR; cách 24 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s01f35,5685,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 68 điểm LiDAR; cách 33 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s01f35,5689,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 484 điểm LiDAR; cách 14 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s01f35,5690,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 111 điểm LiDAR; cách 32 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s01f35,5691,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 25 điểm LiDAR; cách 27 m
+1,L4,s01f35,5694,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 302 điểm LiDAR; cách 15 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s01f35,5696,Pedestrian,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 88 điểm LiDAR; cách 13 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s01f35,5698,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 92 điểm LiDAR; cách 22 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s01f35,5701,Pedestrian,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 70 điểm LiDAR; cách 32 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s02f34,5702,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 61 điểm LiDAR; cách 25 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s02f34,5704,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 124 điểm LiDAR; cách 23 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s02f34,5705,Car,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 228 điểm LiDAR; cách 19 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s02f34,5711,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 123 điểm LiDAR; cách 18 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s02f34,5712,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 84 điểm LiDAR; cách 20 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L4,s02f34,5713,Cyclist,HUY,DUNG,3,E6,chinh,co,K1,hộp ma đã xóa: 70 điểm LiDAR; cách 24 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L5,s01f47,4932,Pedestrian,XANH,DUNG,2,E1,nang,co,T,ngược đầu: yaw lệch 110°; cách 14 m
+1,L5,s01f47,4934,Pedestrian,XANH,DUNG,2,E1,nang,co,T,ngược đầu: yaw lệch 171°; cách 14 m
+1,L5,s05f12,4873,Car,XANH,DUNG,2,E6,chinh,co,PL,hộp ma đã xóa: 229 điểm LiDAR; cách 11 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L5,s05f12,4874,Car,XANH,DUNG,2,E6,chinh,co,PL,hộp ma đã xóa: 459 điểm LiDAR; cách 15 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L5,s05f12,4871,Car,XANH,KHANH,3,E6,chinh,co,PL,hộp ma đã xóa: 240 điểm LiDAR; cách 26 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L5,s05f12,4877,Car,XANH,KHANH,3,E6,chinh,co,PL,hộp ma đã xóa: 267 điểm LiDAR; cách 24 m; người kiểm xác nhận không phải vật cần gán nhãn
+1,L5,s05f12,4882,Car,XANH,KHANH,3,E6,chinh,co,PL,hộp ma đã xóa: 27 điểm LiDAR; cách 38 m
+1,L5,s05f12,4950,Cyclist,XANH,KHANH,3,E5,nang,co,PL,"thiếu vật, đã thêm Cyclist 1.9x0.5x1.6 m; 155 điểm; cách 20 m"
