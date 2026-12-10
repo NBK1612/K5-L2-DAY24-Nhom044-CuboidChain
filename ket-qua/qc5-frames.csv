@@ -1,0 +1,6 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s03f33,F-01,khong_phat_hien_e5,,,,,,"Frame thua nhat L1 (5 hop <=50m: 2 Car, 1 Cyclist, 2 Pedestrian); da quet toan canh khong phat hien E5 xac minh",XANH,,"Hoan tat quet L1 (1/1)"
+L2,s02f59,F-02,khong_phat_hien_e5,,,,,,"Frame thua nhat L2 (4 hop <=50m: 4 Car); da quet toan canh khong phat hien E5 xac minh",XANH,,"Hoan tat quet L2 (1/1)"
+L3,s05f35,F-03,khong_phat_hien_e5,,,,,,"Frame thua nhat L3 (4 hop <=50m: 4 Car); da quet toan canh khong phat hien E5 xac minh",XANH,,"Hoan tat quet L3 (1/1)"
+L4,s01f35,F-04,xac_minh_e5,Pedestrian,9.6,E5,nang,R-N044-02,"Tai x=-6.87 y=-6.66 (dist=9.6m <=30m) co cum 333 diem LiDAR (z=[-1.2,0.0]m, chieu cao ~1.65m, trong khoang z=0..+1m duoi tan cay) va cam07/cam01 thay nguoi dung canh xe dap; hop #5699 da them o r1_L4_K1 nhung bi xoa o ban v1",XANH,XANH,"Loi E5 nang da xac minh (<=30m) -> bat buoc Rework"
+L5,s05f50,F-05,khong_phat_hien_e5,,,,,,"Frame thua nhat L5 (3 hop <=50m: 3 Car); da quet toan canh khong phat hien E5 xac minh",XANH,,"Hoan tat quet L5 (1/1)"
